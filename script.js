@@ -63,7 +63,7 @@ const show = i => {
   det.replaceChildren(tpl[at].content.cloneNode(true));
   $('#count').textContent = `${at + 1} of ${tpl.length}`;
   const pages = det.querySelector('.pages');
-  if (pages) for (let p = 1; p <= 11; p++) { const im = new Image(993, 1404); im.loading = 'lazy'; im.src = `images/report-${p}.webp`; im.alt = `Report page ${p}`; pages.append(im); }
+  if (pages) for (let p = 1; p <= 11; p++) { const im = new Image(993, 1404); im.loading = 'lazy'; im.src = `report-${p}.webp`; im.alt = `Report page ${p}`; pages.append(im); }
   if (!dlg.open) { dlg.showModal(); document.body.style.overflow = 'hidden'; }
   dlg.scrollTop = 0;
 };
